@@ -1,0 +1,359 @@
+{
+  "id": "swiftpdf",
+  "name": "SwiftPDF",
+  "upgradeCode": "46617F44-98C0-54C1-93ED-CFBF45904C20",
+  "sources": [
+    "pdfcraft.wxs",
+    "installer-ui.wxs"
+  ],
+  "icon": "assets/app-icon/swiftpdf.ico",
+  "localization": [],
+  "extensions": [],
+  "payloads": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "NOTICE",
+    "pdfcraft-cli.exe",
+    "swiftpdf.exe",
+    "swiftpdf_thumbs.dll"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\swiftpdf.exe",
+      "",
+      "[#SwiftExe]"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SwiftPdf.Document",
+      "",
+      "PDF Document"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SwiftPdf.Document\\DefaultIcon",
+      "",
+      "\"[#SwiftExe]\",-2"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\CLSID\\{A7CFDEFC-9EB0-55F5-A2CD-EEB783761015}",
+      "",
+      "SwiftPDF thumbnail handler"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\CLSID\\{A7CFDEFC-9EB0-55F5-A2CD-EEB783761015}\\InprocServer32",
+      "",
+      "[#SwiftThumbsDll]"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\CLSID\\{A7CFDEFC-9EB0-55F5-A2CD-EEB783761015}\\InprocServer32",
+      "ThreadingModel",
+      "Apartment"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SwiftPdf.Document\\ShellEx\\{e357fccd-a995-4576-b01f-234630154e96}",
+      "",
+      "{A7CFDEFC-9EB0-55F5-A2CD-EEB783761015}"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\swiftpdf.exe\\ShellEx\\{e357fccd-a995-4576-b01f-234630154e96}",
+      "",
+      "{A7CFDEFC-9EB0-55F5-A2CD-EEB783761015}"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SwiftPdf.Document\\shell\\open\\command",
+      "",
+      "\"[#SwiftExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SwiftPdf.Document",
+      "TypeOverlay",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.pdf\\OpenWithProgids",
+      "SwiftPdf.Document",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\swiftpdf.exe",
+      "FriendlyAppName",
+      "SwiftPDF"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\swiftpdf.exe\\DefaultIcon",
+      "",
+      "\"[#SwiftExe]\",-2"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\swiftpdf.exe\\SupportedTypes",
+      ".pdf",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\swiftpdf.exe\\shell\\open\\command",
+      "",
+      "\"[#SwiftExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\SwiftPdf\\Capabilities",
+      "ApplicationName",
+      "SwiftPDF"
+    ],
+    [
+      "-1",
+      "Software\\SwiftPdf\\Capabilities",
+      "ApplicationDescription",
+      "Open-source PDF workbench"
+    ],
+    [
+      "-1",
+      "Software\\SwiftPdf\\Capabilities",
+      "ApplicationIcon",
+      "[#SwiftExe],0"
+    ],
+    [
+      "-1",
+      "Software\\SwiftPdf\\Capabilities\\FileAssociations",
+      ".pdf",
+      "SwiftPdf.Document"
+    ],
+    [
+      "-1",
+      "Software\\RegisteredApplications",
+      "SwiftPDF",
+      "Software\\SwiftPdf\\Capabilities"
+    ],
+    [
+      "-1",
+      "Software\\SwiftPdf\\Shortcuts",
+      "StartMenu",
+      "#1"
+    ],
+    [
+      "-1",
+      "Software\\SwiftPdf\\Shortcuts",
+      "Desktop",
+      "#1"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.pdf\\shell\\SwiftPdf.Edit",
+      "",
+      "Edit with SwiftPDF"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.pdf\\shell\\SwiftPdf.Edit",
+      "Icon",
+      "\"[#SwiftExe]\",0"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.pdf\\shell\\SwiftPdf.Edit",
+      "MultiSelectModel",
+      "Document"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.pdf\\shell\\SwiftPdf.Edit\\command",
+      "",
+      "\"[#SwiftExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.png\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.png\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.png\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpg\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpg\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpg\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpeg\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpeg\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpeg\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tif\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tif\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tif\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tiff\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tiff\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tiff\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.gif\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.gif\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.gif\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.bmp\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.bmp\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.bmp\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jp2\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jp2\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jp2\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.j2k\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.j2k\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.j2k\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpx\\shell\\SwiftPdf.CreatePdf",
+      "",
+      "Create PDF with SwiftPDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpx\\shell\\SwiftPdf.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpx\\shell\\SwiftPdf.CreatePdf\\command",
+      "",
+      "\"[#SwiftExe]\" --create-images \"%1\""
+    ]
+  ],
+  "mode": "dualScope"
+}

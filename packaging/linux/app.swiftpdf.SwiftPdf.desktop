@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=SwiftPDF
+GenericName=PDF Editor
+Comment=Read, organize, combine, split and secure PDFs
+Exec=swiftpdf %U
+TryExec=swiftpdf
+Icon=app.swiftpdf.SwiftPdf
+Terminal=false
+StartupNotify=true
+StartupWMClass=app.swiftpdf.SwiftPdf
+Categories=Office;Viewer;
+Keywords=pdf;viewer;editor;annotate;sign;forms;merge;split;
+MimeType=application/pdf;
