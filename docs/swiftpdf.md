@@ -1,6 +1,6 @@
 # SwiftPDF: what differs from PdfCraft
 
-SwiftPDF is built from the PdfCraft 0.22.0 source and keeps its MIT OR Apache-2.0 licences and
+SwiftPDF is built from the PdfCraft 0.23.2 source and keeps its MIT OR Apache-2.0 licences and
 copyright notices (see `NOTICE`). Internal crate names stay `pdfcraft-*`; only what a person or the
 operating system sees changed. This page lists the differences so they can be re-applied to a newer
 PdfCraft release.

@@ -3,6 +3,26 @@
 use icu_properties::props::Script;
 use std::path::{Path, PathBuf};
 
+/// SwiftPDF's project page.
+pub const GITHUB: &str = "https://github.com/bharadfi/SwiftPDF";
+
+/// A link and the registry command that opens it.
+#[derive(Clone, Copy, Debug)]
+pub struct Link {
+    pub command: &'static str,
+    pub label: &'static str,
+    pub url: &'static str,
+    /// Icon name: a name of the UI catalogue, or one of the app's own set.
+    pub icon: &'static str,
+}
+
+/// In the order they are shown.
+pub const LINKS: &[Link] = &[Link { command: "help.github", label: "SwiftPDF on GitHub", url: GITHUB, icon: "code-xml" }];
+
+pub fn for_command(id: &str) -> Option<&'static Link> {
+    LINKS.iter().find(|l| l.command == id)
+}
+
 /// The kinds of address a document may ask PdfCraft to open: web pages and email. Anything
 /// else (`file:`, `javascript:`, `data:`, `smb:`, app handlers such as `ms-settings:`) is refused,
 /// because the operating system would hand it to whichever program claims it (#90, #91).

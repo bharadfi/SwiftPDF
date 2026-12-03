@@ -13,7 +13,7 @@ impl PdfCraftApp {
         }
         let Some(doc) = self.session.get(id) else { return };
         let src = doc.export_source();
-        let first = self.views[index].current.min(src.pages.saturating_sub(1));
+        let first = self.views[index].current().min(src.pages.saturating_sub(1));
         let pages: Vec<usize> = if to_end { (first..src.pages).collect() } else { vec![first] };
         self.speech.read(move || {
             // Pages are separated by form feeds; a pause between them reads better as a blank line.
