@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.23.2 (2026-12-03)
+
+SwiftPDF updated to PdfCraft 0.23.2, keeping every SwiftPDF change (name and logo, one top row, signature badges and
+captions, Read Out Loud, scanner, Explorer thumbnails and file icon).
+
+### New from PdfCraft 0.23
+- Rulers along the page area (View > Rulers).
+- Custom and Unicode fonts for text you add to a PDF.
+- A suggested outline: SwiftPDF proposes bookmarks from a document's headings for you to review.
+- Printer's marks and bleed on printed sheets.
+- Better accessibility tools: running headers and footers are marked as artifacts, and heading detection is stricter.
+- Tab groups: drag tabs into groups, pin them, and split panes.
+- F11 fills the screen and keeps the menu bar and panels; the current mode tab reopens its closed tool panel.
+- Many fixes: keyboard focus between form fields, selection actions after highlighting, page thumbnails refreshing in
+  Organize, form flattening, and a refused in-place save telling you to use Save As.
+- The installer no longer runs a PowerShell action that Windows Defender blocked.
+
+### Changed
+- Settings, recovery and window handling now use PdfCraft's shared framework. Preferences are read from your SwiftPDF
+  0.22 settings the first time you start.
+- The About window no longer shows the logo (the framework only draws SVG pictures).
+- Scanned pages each open their own "create a PDF from images" step; "Scan another page" is gone for now.
+
 ## 0.22.0 (2026-11-29)
 
 First release of **SwiftPDF** by FBH, built on PdfCraft 0.22.0.

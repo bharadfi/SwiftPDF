@@ -14,7 +14,7 @@ No account. No telemetry. No cloud.
 [![Download for Windows](https://img.shields.io/badge/Download-Windows%20x64-e85a1c?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/bharadfi/SwiftPDF/releases/latest)
 [![Download for Linux](https://img.shields.io/badge/Download-Linux%20x64-c2284a?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/bharadfi/SwiftPDF/releases/latest)
 
-![Version](https://img.shields.io/badge/version-0.22.0-e85a1c?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.23.2-e85a1c?style=flat-square)
 ![Written in Rust](https://img.shields.io/badge/written%20in-Rust-b7410e?style=flat-square&logo=rust&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-2e7d32?style=flat-square)
 ![Privacy](https://img.shields.io/badge/no%20account-no%20telemetry-1f2937?style=flat-square)
@@ -177,7 +177,7 @@ For the full set of fonts and translations, and for the installers, see [docs/sw
 
 ## About
 
-SwiftPDF is made by **FBH**. It is built on the open-source [PdfCraft](https://github.com/storytold/pdfcraft) project (version 0.22.0), whose MIT and Apache-2.0 licences and copyright notices are kept in [NOTICE](NOTICE), [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE). Third-party fonts, icons and libraries and their licences are listed in [ATTRIBUTION.md](ATTRIBUTION.md).
+SwiftPDF is made by **FBH**. It is built on the open-source [PdfCraft](https://github.com/storytold/pdfcraft) project (version 0.23.2), whose MIT and Apache-2.0 licences and copyright notices are kept in [NOTICE](NOTICE), [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE). Third-party fonts, icons and libraries and their licences are listed in [ATTRIBUTION.md](ATTRIBUTION.md).
 
 SwiftPDF is released under **MIT OR Apache-2.0**.
 
